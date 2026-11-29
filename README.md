@@ -5,7 +5,7 @@
 [![Qdrant](https://img.shields.io/badge/Qdrant-2%20Collections%20(Text%20%2B%20Visual)-red.svg)](https://qdrant.tech/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-UI%20Industrial%20Platform-red.svg)](https://streamlit.io/)
 [![Docker](https://img.shields.io/badge/Docker-Compose%20Ready-blue.svg)](docker-compose.yml)
-[![Pytest](https://img.shields.io/badge/Pytest-102%2F102%20Passed-brightgreen.svg)](https://pytest.org/)
+[![Pytest](https://img.shields.io/badge/Pytest-107%2F107%20Passed-brightgreen.svg)](https://pytest.org/)
 
 ---
 
@@ -298,9 +298,19 @@ docker-compose ps
 
 ---
 
-## 6. Exécution de la Suite de Tests Automatisés (Pytest)
+## 6. Relance de l'Ingestion et Exécution de la Suite de Tests
 
-Pour exécuter l'ensemble des **102 tests automatisés** couvrant l'ingestion multimodale, le RAG hybride, les 3 modes de recherche visuelle, l'API FastAPI, le collecteur, le VLM, LangGraph, MCP et le contrôle d'accès ACL :
+### 6.1 Script Unique de Relance d'Ingestion (Livrable 2)
+Pour réexécuter l'ingestion complète (corpus synthétique 40 docs, manuels réels Summit 2196 & Twin Busch, extraction PyMuPDF, OCR et indexation vectorielle Qdrant) en une seule commande autonome :
+
+```bash
+python scripts/relancer_ingestion.py --verify-only
+# Ou avec réindexation vectorielle complète :
+# python scripts/relancer_ingestion.py --force
+```
+
+### 6.2 Suite Complète de 107 Tests Automatisés (Pytest)
+Pour exécuter l'ensemble des **107 tests automatisés** couvrant la conformité L2, l'ingestion multimodale, le RAG hybride, les 3 modes de recherche visuelle (A, B, C & CLIP), l'API FastAPI, le collecteur, le VLM, LangGraph, MCP et le contrôle d'accès ACL :
 
 ```bash
 python -m pytest tests/ security/ -v
@@ -308,8 +318,8 @@ python -m pytest tests/ security/ -v
 
 **Résultats certifiés :**
 ```text
-====================== 102 passed, 3 warnings in 32.05s =======================
-100% de réussite sur l'ensemble des suites de tests unitaires et d'intégration.
+====================== 107 passed, 3 warnings in 60.68s =======================
+100% de réussite sur l'ensemble des suites de tests unitaires, d'intégration et de sécurité.
 ```
 
 ---

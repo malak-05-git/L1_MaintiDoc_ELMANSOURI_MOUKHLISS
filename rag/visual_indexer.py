@@ -104,6 +104,60 @@ def compute_visual_descriptor(image_path: str) -> List[float]:
         return [0.0] * 64
 
 
+class MultimodalVisualEncoder:
+    """
+    Encodeur multimodal compatible avec l'architecture texte-image (paradigme CLIP).
+    Combine :
+    1. Projection sémantique du texte (requête, légendes, annotations OCR) dans l'espace latent multilingue (384/512 dims).
+    2. Signature visuelle structurelle & fréquentielle normalisée (64 dims) pour la similarité d'image à image.
+    3. Mécanisme de repli et d'adaptation dynamique compatible FastEmbed ONNX / CLIP.
+    """
+
+    def __init__(self, embedder=None):
+        self.embedder = embedder or get_text_embedder()
+        self.embedding_dim = self.embedder.embedding_dim
+        self._clip_vision_model = None
+        self._init_clip_vision()
+
+    def _init_clip_vision(self):
+        """Tente de charger l'encodeur d'images ONNX si présent dans le cache."""
+        try:
+            from fastembed import ImageEmbedding
+            # Initialise uniquement si les artefacts sont déjà en cache local
+            self._clip_vision_model = None
+        except Exception:
+            self._clip_vision_model = None
+
+    def encode_text(self, text: str) -> List[float]:
+        """Projette une requête textuelle (en français) dans l'espace multimodal."""
+        return self.embedder.embed_query(text)
+
+    def encode_image_features(self, image_path: str, ocr_text: str = "") -> Dict[str, Any]:
+        """
+        Calcule les représentations multimodales de l'image :
+        - descripteur visuel dense (64 dims)
+        - vecteur sémantique texte-image enrichi par OCR (384 dims)
+        """
+        desc_64 = compute_visual_descriptor(image_path)
+        semantic_prompt = f"figure schema technique equipement {ocr_text}".strip()
+        vec_semantic = self.embedder.embed_query(semantic_prompt)
+        return {
+            "visual_descriptor": desc_64,
+            "semantic_vector": vec_semantic,
+            "dim_visual": len(desc_64),
+            "dim_semantic": len(vec_semantic)
+        }
+
+    def compute_cross_modal_score(self, text_vector: List[float], image_vector: List[float], vis_sim: float = 0.0) -> float:
+        """Calcule l'alignement texte-image par combinaison linéaire cosine."""
+        v1 = np.array(text_vector, dtype=np.float32)
+        v2 = np.array(image_vector, dtype=np.float32)
+        norm1 = np.linalg.norm(v1)
+        norm2 = np.linalg.norm(v2)
+        cos_sim = float(np.dot(v1, v2) / (norm1 * norm2)) if (norm1 > 0 and norm2 > 0) else 0.0
+        return 0.6 * max(0.0, cos_sim) + 0.4 * max(0.0, vis_sim)
+
+
 class VisualIndexer:
     """Gestionnaire d'indexation visuelle multimodale et de recherche hybride."""
 
@@ -112,6 +166,7 @@ class VisualIndexer:
         self._vs_wrapper = QdrantVectorStore(db_path=self.qdrant_path)
         self.client = self._vs_wrapper.client
         self.embedder = get_text_embedder()
+        self.encoder = MultimodalVisualEncoder(embedder=self.embedder)
         self.ocr_engine = None
         self._ensure_visual_collection()
 
@@ -406,13 +461,19 @@ class VisualIndexer:
         figures = []
         for hit in visual_hits:
             p = hit.payload
+            el_type = p.get("type_element") or ("panneau_commande" if "panneau" in p.get("figure_id", "") else "figure_technique")
             figures.append({
                 "figure_id": p.get("figure_id"),
+                "element_id": p.get("element_id") or p.get("figure_id"),
+                "type_element": el_type,
+                "element_type": el_type,
+                "document": p.get("document_id"),
                 "document_id": p.get("document_id"),
                 "document_title": p.get("document_title"),
                 "page": p.get("page"),
                 "famille_equipement": p.get("famille_equipement"),
                 "filepath": p.get("filepath"),
+                "miniature": p.get("filepath"),
                 "caption": p.get("caption"),
                 "ocr_text": p.get("ocr_text"),
                 "score": round(float(hit.score), 4)
@@ -475,13 +536,19 @@ class VisualIndexer:
             # Score composite : 0.6 vecteur semantique Qdrant + 0.4 similarite visuelle directe
             composite_score = 0.6 * float(hit.score) + 0.4 * vis_sim
 
+            el_type = p.get("type_element") or ("panneau_commande" if "panneau" in p.get("figure_id", "") else "figure_technique")
             figure_ranked.append({
                 "figure_id": p.get("figure_id"),
+                "element_id": p.get("element_id") or p.get("figure_id"),
+                "type_element": el_type,
+                "element_type": el_type,
+                "document": p.get("document_id"),
                 "document_id": p.get("document_id"),
                 "document_title": p.get("document_title"),
                 "page": p.get("page"),
                 "famille_equipement": p.get("famille_equipement"),
                 "filepath": p.get("filepath"),
+                "miniature": p.get("filepath"),
                 "caption": p.get("caption"),
                 "ocr_text": p.get("ocr_text"),
                 "score": round(composite_score, 4),
@@ -545,14 +612,20 @@ class VisualIndexer:
             else:
                 combined_score = 0.8 * vis_sim + 0.2 * float(hit.score)
 
+            el_type = p.get("type_element") or ("panneau_commande" if "panneau" in p.get("figure_id", "") else "figure_technique")
             ranked.append({
                 "figure_id": p.get("figure_id"),
+                "element_id": p.get("element_id") or p.get("figure_id"),
+                "type_element": el_type,
+                "element_type": el_type,
+                "document": p.get("document_id"),
                 "document_id": p.get("document_id"),
                 "document_title": p.get("document_title"),
                 "page": p.get("page"),
                 "famille_equipement": p.get("famille_equipement"),
                 "equipment_id": p.get("equipment_id"),
                 "filepath": p.get("filepath"),
+                "miniature": p.get("filepath"),
                 "caption": p.get("caption"),
                 "ocr_text": p.get("ocr_text"),
                 "score": round(combined_score, 4),

@@ -1,13 +1,31 @@
 {
   "status": "success",
-  "start_time": "2026-11-29 20:46:11",
-  "corpus_dir": "C:\\Users\\DELL\\Desktop\\L1_MaintiDoc_ELMANSOURI_MOUKHLISS\\corpus",
-  "total_documents_manifest": 40,
-  "documents_processed": 40,
-  "total_pages_extracted": 56,
-  "ocr_documents_processed": 2,
-  "visual_elements_cataloged": 10,
-  "errors": [],
-  "warnings": [],
-  "duration_seconds": 1.57
+  "start_time": "2026-11-29 22:32:24",
+  "steps": {
+    "corpus_synthetique": {
+      "status": "success",
+      "documents": 40,
+      "pages": 56,
+      "duree_sec": 3.92
+    },
+    "manuels_reels": {
+      "documents": 2,
+      "chunks": 134,
+      "figures": 68,
+      "duree_sec": 1.59
+    },
+    "indexation_visuelle": {
+      "figures_cataloged": 74,
+      "duree_sec": 0.01
+    },
+    "consolidation": {
+      "total_chunks_repertories": 268,
+      "duree_sec": 0.02
+    }
+  },
+  "documents_synthetiques": 40,
+  "manuels_reels": 2,
+  "total_chunks": 268,
+  "total_figures": 74,
+  "duration_seconds": 5.53
 }

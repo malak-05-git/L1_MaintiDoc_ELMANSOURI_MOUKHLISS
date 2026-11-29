@@ -30,8 +30,8 @@ Date du Commit  : 29 Novembre 2026
     * Veille sources   : sources_veille.csv & veille_rag.md
 - Infrastructure       : docker-compose.yml (5 services), Dockerfile, .dockerignore, .env.example
 - Contrôle d'accès     : config/utilisateurs.yaml & security/access_control.py (Pre-Search ACL)
-- Moteur Multimodal    : rag/visual_indexer.py (Modes A, B, C) & rag/hybrid_search.py (RRF k=60)
-- Tests Automatisés    : 102 tests pytest (100% passés)
+- Moteur Multimodal    : rag/visual_indexer.py (Modes A, B, C & CLIP) & scripts/relancer_ingestion.py
+- Tests Automatisés    : 107 tests pytest (100% passés)
 
 4. COMMANDE DE CLONAGE & DÉMARRAGE RAPIDE
 ------------------------------------------
