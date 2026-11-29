@@ -1,42 +1,24 @@
+https://github.com/malak-05-git/L1_MaintiDoc_ELMANSOURI_MOUKHLISS
+v0.2-L2
+
 ================================================================================
 MAINTiDOC — LIVRABLE 2 : LIEN DU DÉPÔT GITHUB & MÉTADONNÉES DE VERSION
 ================================================================================
-
 1. INFORMATIONS DU PROJET
--------------------------
 Nom du projet   : MAINTiDOC — Assistant Documentaire Multimodal et Agentique pour la Maintenance
-Module          : Projet intégrateur d'IA générative multimodale
-Établissement   : École Marocaine des Sciences de l'Ingénieur (EMSI — Centre Orangers)
+Module          : Projet intégrateur d'IA générative multimodale (EMSI Centre Orangers)
 Promotion / Gpe : 5IIR — Groupe G4
 Auteurs         : Salma EL MANSOURI & Malak MOUKHLISS
-Nom du binôme   : ELMANSOURI
+Nom du binôme   : ELMANSOURI-MOUKHLISS (ou ELMANSOURI)
 
 2. DÉPÔT GITHUB OFFICIEL & VERSIONNEMENT
-----------------------------------------
 URL du Dépôt    : https://github.com/malak-05-git/L1_MaintiDoc_ELMANSOURI_MOUKHLISS
 Branche         : master
 Tag de Release  : v0.2-L2
-Commit Hash     : 348db33 (Tag v0.2-L2)
-Date du Commit  : 29 Novembre 2026
 
-3. RÉSUMÉ DES LIVRABLES FOURNIS DANS LE DÉPÔT
-----------------------------------------------
-- Rapport Officiel L2  : L2_MaintiDoc_ELMANSOURI_Rapport.pdf (8 pages certifiées)
-- Veille Scientifique  : L2_MaintiDoc_ELMANSOURI_Veille.pdf (3 pages, 6 sources 2023-2024)
-- Dossier Résultats    : L2_MaintiDoc_ELMANSOURI_Resultats/
-    * 6 Captures écran : L2_MaintiDoc_ELMANSOURI_Resultats/captures/
-    * Banc d'essai     : questions_test.csv (20 questions) & resultats_evaluation.csv
-    * Benchmarks       : benchmark_outils.csv & BENCHMARK_OUTILS.md
-    * Veille sources   : sources_veille.csv & veille_rag.md
-- Infrastructure       : docker-compose.yml (5 services), Dockerfile, .dockerignore, .env.example
-- Contrôle d'accès     : config/utilisateurs.yaml & security/access_control.py (Pre-Search ACL)
-- Moteur Multimodal    : rag/visual_indexer.py (Modes A, B, C & CLIP) & scripts/relancer_ingestion.py
-- Tests Automatisés    : 107 tests pytest (100% passés)
-
-4. COMMANDE DE CLONAGE & DÉMARRAGE RAPIDE
-------------------------------------------
-git clone https://github.com/malak-05-git/L1_MaintiDoc_ELMANSOURI_MOUKHLISS.git
-cd L1_MaintiDoc_ELMANSOURI_MOUKHLISS
-git checkout v0.2-L2
-docker-compose up -d
+3. LIVRABLES FOURNIS
+- Rapport Officiel L2  : L2_MaintiDoc_ELMANSOURI-MOUKHLISS_Rapport.pdf (8 pages certifiées)
+- Veille Scientifique  : L2_MaintiDoc_ELMANSOURI-MOUKHLISS_Veille.pdf (3 pages, 6 sources >=2023)
+- Dossier Résultats    : L2_MaintiDoc_ELMANSOURI-MOUKHLISS_Resultats/
+- Suite de Tests       : 107 tests pytest automatisés (100% succès)
 ================================================================================

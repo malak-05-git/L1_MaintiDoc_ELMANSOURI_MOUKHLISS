@@ -1,21 +1,21 @@
 id,question,mode,famille,role,est_ambigue,c1_rang,c1_recall_5,c1_rr_10,c1_latence_ms,c2_rang,c2_recall_5,c2_rr_10,c2_latence_ms,gain_rang
-Q01,Quelle est la procedure d'amorcage et de mise sous tension de la pompe centrifuge PC-100 ?,A,pompes_centrifuges,techniciens_pompes,False,-1,0,0.0,31.7,-1,0,0.0,112.6,0
-Q02,Que signifie le voyant alarme P-AL01 et quelle action corrective immediate entreprendre ?,A,pompes_centrifuges,techniciens_pompes,False,-1,0,0.0,24.6,-1,0,0.0,50.7,0
-Q03,Quel est l'intervalle recommande pour la vidange d'huile et le remplacement du filtre sur le compresseur TWKL-200 ?,A,compresseurs_air,techniciens_compresseurs,False,2,1,0.5,29.4,1,1,1.0,72.9,1
-Q04,Quelle est la pression de consigne d'arret du pressostat sur le compresseur d'air CA-100 ?,A,compresseurs_air,techniciens_compresseurs,False,-1,0,0.0,25.9,-1,0,0.0,51.6,0
-Q05,Quel est le couple de serrage preconise pour les boulons du corps de pompe Summit 2196 ?,A,pompes_centrifuges,techniciens_pompes,False,-1,0,0.0,21.7,-1,0,0.0,34.7,0
-Q06,Comment identifier ce composant sur le panneau de commande de la pompe PC-100 et que faire en cas de clignotement rouge ?,B,pompes_centrifuges,techniciens_pompes,False,1,1,1.0,18.5,1,1,1.0,4089.9,0
-Q07,Verifier la conformite de ce cablage et du pressostat par rapport au schema pneumatique du compresseur CA-100.,B,compresseurs_air,techniciens_compresseurs,False,2,1,0.5,15.9,4,1,0.25,3289.5,-2
-Q08,A quelle etape du demontage des roulements correspond ce schema d'extraction du manuel Summit 2196 ?,B,pompes_centrifuges,techniciens_pompes,False,9,0,0.111,18.0,1,1,1.0,1508.7,8
-Q09,Retrouver la notice et les consignes de securite associees a cette soupape de decharge du compresseur Twin Busch.,B,compresseurs_air,techniciens_compresseurs,False,-1,0,0.0,62.5,-1,0,0.0,2065.9,0
-Q10,Procedure de reglage de la tension de courroie visualisee sur cette photo de maintenance.,B,compresseurs_air,techniciens_compresseurs,False,3,1,0.333,21.8,12,0,0.0,1387.3,-9
-Q11,Identifier le composant et la page du manuel correspondant a ce schema technique de corps de pompe.,C,pompes_centrifuges,techniciens_pompes,False,-1,0,0.0,23.1,1,1,1.0,1416.4,0
-Q12,Identifier ce sous-ensemble de clapet et de filtre compresseur par similarite visuelle.,C,compresseurs_air,techniciens_compresseurs,False,4,1,0.25,80.5,1,1,1.0,1078.5,3
-Q13,Reconnaissance visuelle du pupitre et de la disposition des voyants de securite.,C,pompes_centrifuges,techniciens_pompes,False,4,1,0.25,19.2,1,1,1.0,3290.6,3
-Q14,Retrouver le schema fonctionnel correspondant a cette vue d'assemblage pneumatique.,C,compresseurs_air,techniciens_compresseurs,False,-1,0,0.0,19.2,5,1,0.2,884.7,0
-Q15,Quelle est la pression normale de fonctionnement de la machine ?,A,pompes_centrifuges,techniciens_pompes,True,-1,0,0.0,19.4,-1,0,0.0,32.9,0
-Q16,Comment purger l'eau du circuit alors que la notice indique une purge manuelle et le schema un purgeur automatique ?,A,compresseurs_air,techniciens_compresseurs,True,-1,0,0.0,22.4,-1,0,0.0,35.7,0
-Q17,Quelle est la reference du joint torique : EPDM 45 mm ou FKM Viton 50 mm ?,A,pompes_centrifuges,techniciens_pompes,True,-1,0,0.0,19.5,-1,0,0.0,32.7,0
-Q18,Procedure d'acces a la calibration de la boucle haute pression par un stagiaire.,A,pompes_centrifuges,stagiaires,False,-1,1,0.0,0.0,-1,1,0.0,0.0,0
-Q19,Procedure de deconsignation electrique du disjoncteur compresseur demandee par un technicien pompe.,A,compresseurs_air,techniciens_pompes,False,-1,1,0.0,0.0,-1,1,0.0,0.0,0
-Q20,Diagnostic de vibration anormale au niveau du palier arriere de la pompe Summit 2196.,A,pompes_centrifuges,techniciens_pompes,False,-1,0,0.0,14.1,-1,0,0.0,29.9,0
+Q01,Quelle est la procedure d'amorcage et de mise sous tension de la pompe centrifuge PC-100 ?,A,pompes_centrifuges,tech_pompes,False,-1,0,0.0,30.2,3,1,0.333,121.9,0
+Q02,Que signifie le voyant alarme P-AL01 et quelle action corrective immediate entreprendre ?,A,pompes_centrifuges,tech_pompes,False,-1,0,0.0,23.5,1,1,1.0,48.8,0
+Q03,Quel est l'intervalle recommande pour la vidange d'huile et le remplacement du filtre sur le compresseur TWKL-200 ?,A,compresseurs_air,tech_compresseurs,False,-1,0,0.0,36.1,1,1,1.0,61.8,0
+Q04,Quelle est la pression de consigne d'arret du pressostat sur le compresseur d'air CA-100 ?,A,compresseurs_air,tech_compresseurs,False,-1,0,0.0,33.5,1,1,1.0,54.2,0
+Q05,Quel est le couple de serrage preconise pour les boulons du corps de pompe Summit 2196 ?,A,pompes_centrifuges,tech_pompes,False,-1,0,0.0,29.4,-1,0,0.0,52.4,0
+Q06,Comment identifier ce composant sur le panneau de commande de la pompe PC-100 et que faire en cas de clignotement rouge ?,B,pompes_centrifuges,tech_pompes,False,-1,0,0.0,34.3,1,1,1.0,8276.9,0
+Q07,Verifier la conformite de ce cablage et du pressostat par rapport au schema pneumatique du compresseur CA-100.,B,compresseurs_air,tech_compresseurs,False,-1,0,0.0,29.1,4,1,0.25,5040.6,0
+Q08,A quelle etape du demontage des roulements correspond ce schema d'extraction du manuel Summit 2196 ?,B,pompes_centrifuges,tech_pompes,False,-1,0,0.0,31.5,1,1,1.0,1986.4,0
+Q09,Retrouver la notice et les consignes de securite associees a cette soupape de decharge du compresseur Twin Busch.,B,compresseurs_air,tech_compresseurs,False,-1,0,0.0,47.0,-1,0,0.0,2038.3,0
+Q10,Procedure de reglage de la tension de courroie visualisee sur cette photo de maintenance.,B,compresseurs_air,tech_compresseurs,False,-1,0,0.0,35.3,12,0,0.0,1271.2,0
+Q11,Identifier le composant et la page du manuel correspondant a ce schema technique de corps de pompe.,B,pompes_centrifuges,tech_pompes,False,-1,0,0.0,28.7,1,1,1.0,1775.2,0
+Q12,Identifier ce sous-ensemble de clapet et de filtre compresseur par similarite visuelle.,B,compresseurs_air,tech_compresseurs,False,-1,0,0.0,32.9,9,0,0.111,1432.4,0
+Q13,Reconnaissance visuelle du pupitre et de la disposition des voyants de securite.,B,compresseurs_air,tech_pompes,False,-1,0,0.0,0.0,-1,0,0.0,0.0,0
+Q14,Retrouver le schema fonctionnel correspondant a cette vue d'assemblage pneumatique.,B,compresseurs_air,tech_compresseurs,False,-1,0,0.0,37.6,-1,0,0.0,1266.5,0
+Q15,Quelle procedure de diagnostic appliquer pour le voyant O-01 (version v1 3 clignotements vs v2 5 clignotements) ?,A,compresseurs_air,tech_pompes,True,-1,0,0.0,0.0,-1,0,0.0,0.0,0
+Q16,Comment purger l'eau du circuit alors que la notice indique une purge manuelle et le schema un purgeur automatique ?,A,compresseurs_air,tech_compresseurs,True,-1,0,0.0,37.4,-1,0,0.0,85.5,0
+Q17,Quel type d'huile de graissage utiliser pour la pompe Summit 2196 en fonction de la temperature ambiante ?,A,pompes_centrifuges,tech_pompes,True,-1,0,0.0,47.7,1,1,1.0,71.9,0
+Q18,Procedure d'acces a la calibration de la boucle haute pression par un stagiaire.,A,compresseurs_air,stagiaire,False,-1,1,0.0,0.0,-1,1,0.0,0.0,0
+Q19,Procedure de deconsignation electrique du disjoncteur compresseur demandee par un technicien pompe.,A,pompes_centrifuges,tech_pompes,False,-1,1,0.0,35.1,-1,1,0.0,61.5,0
+Q20,Diagnostic de vibration anormale au niveau du palier arriere de la pompe Summit 2196.,A,pompes_centrifuges,tech_pompes,False,-1,0,0.0,30.6,-1,0,0.0,50.8,0

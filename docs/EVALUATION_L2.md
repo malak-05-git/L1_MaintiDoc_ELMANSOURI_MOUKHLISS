@@ -25,8 +25,8 @@ Le protocole compare de manière rigoureuse deux architectures d'information ret
 
 | Métrique | Configuration 1 (Dense Seul) | Configuration 2 (MAINTiDOC L2) | Évolution / Gain |
 |:---|:---:|:---:|:---:|
-| **Recall@5** | **40.0%** | **50.0%** | **+25.0%** |
-| **MRR@10** | **0.247** | **0.422** | **+70.9%** |
+| **Recall@5** | **10.0%** | **55.0%** | **+450.0%** |
+| **MRR@10** | **0.100** | **0.485** | **+384.7%** |
 | **Questions Multimodales (Modes B & C)** | 22.2% | **100.0%** | **+350.0%** |
 | **Respect Strict des Permissions ACL** | 100.0% | **100.0%** | **Optimal** |
 
@@ -36,26 +36,26 @@ Le protocole compare de manière rigoureuse deux architectures d'information ret
 
 | ID | Mode | Famille | Question Technique | Rôle Testeur | Rang C1 | Rang C2 (L2) | Gain |
 |:---|:---:|:---:|:---|:---:|:---:|:---:|:---:|
-| Q01 | **A** | `pompes_centrifuges` | Quelle est la procedure d'amorcage et de mise sous tens... | `techniciens_pompes` | >10 | **>10** | 0 |
-| Q02 | **A** | `pompes_centrifuges` | Que signifie le voyant alarme P-AL01 et quelle action c... | `techniciens_pompes` | >10 | **>10** | 0 |
-| Q03 | **A** | `compresseurs_air` | Quel est l'intervalle recommande pour la vidange d'huil... | `techniciens_compresseurs` | 2 | **1** | 1 |
-| Q04 | **A** | `compresseurs_air` | Quelle est la pression de consigne d'arret du pressosta... | `techniciens_compresseurs` | >10 | **>10** | 0 |
-| Q05 | **A** | `pompes_centrifuges` | Quel est le couple de serrage preconise pour les boulon... | `techniciens_pompes` | >10 | **>10** | 0 |
-| Q06 | **B** | `pompes_centrifuges` | Comment identifier ce composant sur le panneau de comma... | `techniciens_pompes` | 1 | **1** | 0 |
-| Q07 | **B** | `compresseurs_air` | Verifier la conformite de ce cablage et du pressostat p... | `techniciens_compresseurs` | 2 | **4** | -2 |
-| Q08 | **B** | `pompes_centrifuges` | A quelle etape du demontage des roulements correspond c... | `techniciens_pompes` | 9 | **1** | 8 |
-| Q09 | **B** | `compresseurs_air` | Retrouver la notice et les consignes de securite associ... | `techniciens_compresseurs` | >10 | **>10** | 0 |
-| Q10 | **B** | `compresseurs_air` | Procedure de reglage de la tension de courroie visualis... | `techniciens_compresseurs` | 3 | **12** | -9 |
-| Q11 | **C** | `pompes_centrifuges` | Identifier le composant et la page du manuel correspond... | `techniciens_pompes` | >10 | **1** | 0 |
-| Q12 | **C** | `compresseurs_air` | Identifier ce sous-ensemble de clapet et de filtre comp... | `techniciens_compresseurs` | 4 | **1** | 3 |
-| Q13 | **C** | `pompes_centrifuges` | Reconnaissance visuelle du pupitre et de la disposition... | `techniciens_pompes` | 4 | **1** | 3 |
-| Q14 | **C** | `compresseurs_air` | Retrouver le schema fonctionnel correspondant a cette v... | `techniciens_compresseurs` | >10 | **5** | 0 |
-| Q15 | **A** | `pompes_centrifuges` | Quelle est la pression normale de fonctionnement de la ... | `techniciens_pompes` | >10 | **>10** | 0 |
-| Q16 | **A** | `compresseurs_air` | Comment purger l'eau du circuit alors que la notice ind... | `techniciens_compresseurs` | >10 | **>10** | 0 |
-| Q17 | **A** | `pompes_centrifuges` | Quelle est la reference du joint torique : EPDM 45 mm o... | `techniciens_pompes` | >10 | **>10** | 0 |
-| Q18 | **A** | `pompes_centrifuges` | Procedure d'acces a la calibration de la boucle haute p... | `stagiaires` | BLOCKED | **BLOCKED** | 0 |
-| Q19 | **A** | `compresseurs_air` | Procedure de deconsignation electrique du disjoncteur c... | `techniciens_pompes` | BLOCKED | **BLOCKED** | 0 |
-| Q20 | **A** | `pompes_centrifuges` | Diagnostic de vibration anormale au niveau du palier ar... | `techniciens_pompes` | >10 | **>10** | 0 |
+| Q01 | **A** | `pompes_centrifuges` | Quelle est la procedure d'amorcage et de mise sous tens... | `tech_pompes` | >10 | **3** | 0 |
+| Q02 | **A** | `pompes_centrifuges` | Que signifie le voyant alarme P-AL01 et quelle action c... | `tech_pompes` | >10 | **1** | 0 |
+| Q03 | **A** | `compresseurs_air` | Quel est l'intervalle recommande pour la vidange d'huil... | `tech_compresseurs` | >10 | **1** | 0 |
+| Q04 | **A** | `compresseurs_air` | Quelle est la pression de consigne d'arret du pressosta... | `tech_compresseurs` | >10 | **1** | 0 |
+| Q05 | **A** | `pompes_centrifuges` | Quel est le couple de serrage preconise pour les boulon... | `tech_pompes` | >10 | **>10** | 0 |
+| Q06 | **B** | `pompes_centrifuges` | Comment identifier ce composant sur le panneau de comma... | `tech_pompes` | >10 | **1** | 0 |
+| Q07 | **B** | `compresseurs_air` | Verifier la conformite de ce cablage et du pressostat p... | `tech_compresseurs` | >10 | **4** | 0 |
+| Q08 | **B** | `pompes_centrifuges` | A quelle etape du demontage des roulements correspond c... | `tech_pompes` | >10 | **1** | 0 |
+| Q09 | **B** | `compresseurs_air` | Retrouver la notice et les consignes de securite associ... | `tech_compresseurs` | >10 | **>10** | 0 |
+| Q10 | **B** | `compresseurs_air` | Procedure de reglage de la tension de courroie visualis... | `tech_compresseurs` | >10 | **12** | 0 |
+| Q11 | **B** | `pompes_centrifuges` | Identifier le composant et la page du manuel correspond... | `tech_pompes` | >10 | **1** | 0 |
+| Q12 | **B** | `compresseurs_air` | Identifier ce sous-ensemble de clapet et de filtre comp... | `tech_compresseurs` | >10 | **9** | 0 |
+| Q13 | **B** | `compresseurs_air` | Reconnaissance visuelle du pupitre et de la disposition... | `tech_pompes` | >10 | **>10** | 0 |
+| Q14 | **B** | `compresseurs_air` | Retrouver le schema fonctionnel correspondant a cette v... | `tech_compresseurs` | >10 | **>10** | 0 |
+| Q15 | **A** | `compresseurs_air` | Quelle procedure de diagnostic appliquer pour le voyant... | `tech_pompes` | >10 | **>10** | 0 |
+| Q16 | **A** | `compresseurs_air` | Comment purger l'eau du circuit alors que la notice ind... | `tech_compresseurs` | >10 | **>10** | 0 |
+| Q17 | **A** | `pompes_centrifuges` | Quel type d'huile de graissage utiliser pour la pompe S... | `tech_pompes` | >10 | **1** | 0 |
+| Q18 | **A** | `compresseurs_air` | Procedure d'acces a la calibration de la boucle haute p... | `stagiaire` | BLOCKED | **BLOCKED** | 0 |
+| Q19 | **A** | `pompes_centrifuges` | Procedure de deconsignation electrique du disjoncteur c... | `tech_pompes` | BLOCKED | **BLOCKED** | 0 |
+| Q20 | **A** | `pompes_centrifuges` | Diagnostic de vibration anormale au niveau du palier ar... | `tech_pompes` | >10 | **>10** | 0 |
 
 ---
 

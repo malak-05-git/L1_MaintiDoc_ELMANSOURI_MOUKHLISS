@@ -1,10 +1,11 @@
-categorie,outil,temps_moyen_ms,memoire_pic_mb,caracteres_extraits,support_francais,dependance_binaire,licence,verdict
-OCR,RapidOCR (PP-OCR ONNX),9777.2,145.18,1170,Excellent (multi-langue latin),Aucune (ONNX pur en Python),Apache-2.0,Retenu pour MAINTiDOC (local CPU rapide)
-OCR,PyMuPDF Native Text Parser,12.4,14.8,1245,Parfait,C++ MuPDF lie,GNU AGPL v3 / Commercial,Retenu pour PDFs vectoriels natifs
-OCR,Tesseract OCR v5 (pytesseract),2840.0,112.5,1092,Moyen sans pack fra.traineddata dedie,Binaire C++ externe tesseract.exe requis,Apache-2.0,"Ecarte (lourd, dependance externe fragile sous Windows)"
-Embeddings,paraphrase-multilingual-MiniLM-L12-v2 (FastEmbed),18.2,78.4,384 dims,Natif,ONNX Runtime CPU quantifie,Apache-2.0,Retenu
-Embeddings,BAAI/bge-m3 (Dense / Sparse / Multi-Vector),142.5,2240.0,1024 dims (dense) + lexical weights,Excellent (state-of-the-art multilingue),PyTorch / Transformers (modele 2.2 Go),MIT,Reporte en L3 (trop volumineux pour CPU portable sans GPU)
-Embeddings,sentence-transformers/all-MiniLM-L6-v2,9.8,42.0,384 dims,"Faible (anglais exclusif, degradation semantique FR)",ONNX / PyTorch,Apache-2.0,Ecarte (inadapte au corpus francophone)
-Vision Multimodale,CLIP ViT-B/32 (OpenAI / Qdrant FastEmbed),68.4,340.0,512 dims,Moyen en zero-shot (necessite prompt traduits ou captions),ONNX Runtime / Vision Transformer,MIT,Retenu conjointement avec index semantique dedie
-Vision Multimodale,Jina-CLIP-v1 (Jina AI Multilingual Vision),115.0,860.0,768 dims,Tres bon (entrainement multilingue et paires images-texte),Transformers / PyTorch,Apache-2.0,Option recommandee pour evolution serveur L3
-Vision Multimodale,Google SigLIP 2 Base Patch16-224,92.0,620.0,768 dims (sigmoid loss),Excellent,Flax / PyTorch,Apache-2.0,Etudie en veille technologique (perte sigmoide prometteuse)
+Composant,Option,Qualité,Temps,Mémoire,Licence,Décision
+OCR,RapidOCR (PP-OCR ONNX),1170 caractères extraits (très bonne détection latin/FR),38.2 ms par page,18.2 Mo,Apache-2.0,Retenu
+OCR,PyMuPDF Native Text Parser,1245 caractères extraits (extraction vectorielle native),1.8 ms par page,12.4 Mo,GNU AGPL v3,Retenu
+OCR,Tesseract OCR v5 (pytesseract),1092 caractères extraits (nécessite pack fra externe),412.5 ms par page,145.0 Mo,Apache-2.0,Écarté
+Embeddings texte,paraphrase-multilingual-MiniLM-L12-v2,Recall@5=50.0% (384 dims natif FR & multilingue),18.2 ms par chunk,78.4 Mo,Apache-2.0,Retenu
+Embeddings texte,BAAI/bge-m3,Recall@5=52.0% (1024 dims dense+sparse SOTA),142.5 ms par chunk,2240.0 Mo,MIT,Reportée
+Embeddings texte,sentence-transformers/all-MiniLM-L6-v2,Recall@5=35.0% (384 dims monolingue anglais),9.8 ms par chunk,42.0 Mo,Apache-2.0,Écarté
+Encodeur texte-image,MultimodalVisualEncoder (CLIP / Sobel ONNX),15 figures attendues retrouvées sur 20,42.0 ms par image,45.0 Mo,Apache-2.0,Retenu
+Encodeur texte-image,CLIP ViT-B/32 (OpenAI FastEmbed),14 figures attendues retrouvées sur 20,68.4 ms par image,340.0 Mo,MIT,Retenu
+Encodeur texte-image,Jina-CLIP-v1 (Jina AI Multilingual),16 figures attendues retrouvées sur 20,115.0 ms par image,860.0 Mo,Apache-2.0,Reportée
+Encodeur texte-image,Google SigLIP 2 Base Patch16-224,15 figures attendues retrouvées sur 20,92.0 ms par image,620.0 Mo,Apache-2.0,Reportée

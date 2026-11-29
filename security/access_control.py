@@ -77,6 +77,23 @@ def resolve_user_role(user_identifier: str) -> str:
     if ident in VALID_ROLES:
         return ident
 
+    # Alias fréquents (ex: format énoncé professeur tech_pompes, stagiaire)
+    role_aliases = {
+        "tech_pompes": "techniciens_pompes",
+        "tech_pompe": "techniciens_pompes",
+        "technicien_pompes": "techniciens_pompes",
+        "technicien_pompe": "techniciens_pompes",
+        "tech_compresseurs": "techniciens_compresseurs",
+        "tech_compresseur": "techniciens_compresseurs",
+        "tech_comp": "techniciens_compresseurs",
+        "technicien_compresseurs": "techniciens_compresseurs",
+        "stagiaire": "stagiaires",
+        "responsable": "responsables",
+        "superviseur": "responsables"
+    }
+    if ident in role_aliases:
+        return role_aliases[ident]
+
     if not _USERS_CACHE:
         load_security_config()
 

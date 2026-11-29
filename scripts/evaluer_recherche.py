@@ -37,7 +37,56 @@ def load_test_questions() -> List[Dict[str, Any]]:
     with open(QUESTIONS_CSV, "r", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            questions.append(row)
+            # Normalisation compatible format enseignant (question_id, photo, utilisateur, elements_attendus)
+            q_id = row.get("question_id") or row.get("id", "Q00")
+            q_text = row.get("question", "")
+            photo = row.get("photo") or row.get("photo_path", "")
+            user = row.get("utilisateur") or row.get("role_autorise", "responsables")
+            q_type = row.get("type_question") or row.get("mode", "texte")
+
+            # Extraction doc et page attendue
+            el_att = row.get("elements_attendus", "")
+            if el_att:
+                if "aucun" in el_att.lower() or "refus" in el_att.lower():
+                    gt_doc = "aucun"
+                    gt_page = 0
+                else:
+                    parts = el_att.strip().split(" p.")
+                    gt_doc = parts[0].strip()
+                    gt_page = int(parts[1].strip()) if len(parts) > 1 and parts[1].strip().isdigit() else 1
+            else:
+                gt_doc = row.get("ground_truth_doc", "")
+                gt_page = int(row.get("ground_truth_page", 1)) if row.get("ground_truth_page") else 1
+
+            # Famille d'équipement
+            famille = row.get("famille", "")
+            if not famille:
+                if any(k in (q_text + gt_doc).lower() for k in ["pompe", "pc-", "summit"]):
+                    famille = "pompes_centrifuges"
+                else:
+                    famille = "compresseurs_air"
+
+            mode = "A"
+            if photo:
+                mode = "B" if len(q_text) > 30 else "C"
+
+            questions.append({
+                "id": q_id,
+                "question_id": q_id,
+                "question": q_text,
+                "photo": photo,
+                "photo_path": photo,
+                "utilisateur": user,
+                "role_autorise": user,
+                "elements_attendus": el_att or f"{gt_doc} p.{gt_page}",
+                "ground_truth_doc": gt_doc,
+                "ground_truth_page": gt_page,
+                "famille": famille,
+                "mode": mode,
+                "type_question": q_type,
+                "est_ambigue": "True" if q_type in ["ambigu", "contradictoire"] else "False",
+                "description_attente": f"Attendu : {gt_doc} page {gt_page}"
+            })
     return questions
 
 
