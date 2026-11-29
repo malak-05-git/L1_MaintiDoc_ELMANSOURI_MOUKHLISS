@@ -273,16 +273,21 @@ Génère automatiquement le rapport scientifique [`reports/rag_evaluation_report
 
 ## 5. Déploiement Conteneurisé avec Docker Compose
 
-L'ensemble de la stack MAINTiDOC se déploie en une seule commande via Docker Compose :
+L'ensemble de la stack MAINTiDOC se clone et se déploie via Docker Compose :
 
 ```bash
-# 1. Copier le fichier d'environnement modèle
+# 1. Cloner le dépôt et se positionner sur le tag Livrable 2
+git clone https://github.com/malak-05-git/L1_MaintiDoc_ELMANSOURI_MOUKHLISS.git
+cd L1_MaintiDoc_ELMANSOURI_MOUKHLISS
+git checkout v0.2-L2
+
+# 2. Copier le fichier d'environnement modèle
 cp .env.example .env
 
-# 2. Démarrer les 5 conteneurs (FastAPI, Streamlit, Qdrant, PostgreSQL, MinIO)
-docker-compose up -d --build
+# 3. Démarrer les services (FastAPI, Streamlit, Qdrant)
+docker-compose up -d
 
-# 3. Vérifier l'état de santé des services
+# 4. Vérifier l'état de santé des services
 docker-compose ps
 ```
 
