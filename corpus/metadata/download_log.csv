@@ -1,0 +1,84 @@
+timestamp,url,status,file_type,http_code,message
+2026-11-05T10:30:24.145255Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:30:35.587796Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-05T10:30:36.879258Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:34:18.105783Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,0,"Erreur de connexion reseau apres 2 essais : HTTPSConnectionPool(host='www.pseau.org', port=443): Max retries exceeded with url: /outils/ouvrages/grundfos_the_pump_handbook.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pseau.org', port=443) at 0x26e701cb590>, 'Connection to www.pseau.org timed out. (connect timeout=25)'))"
+2026-11-05T10:35:24.035699Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,0,"Echec de connexion : HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Max retries exceeded with url: /wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png (Caused by SSLError(SSLWantReadError(2, 'The operation did not complete (read) (_ssl.c:992)')))"
+2026-11-05T10:35:24.983985Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:35:24.983985Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:37:14.413161Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:37:22.691649Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-05T10:37:23.275092Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:37:23.278181Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:39:02.168324Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:39:16.084877Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-05T10:39:16.378125Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:39:16.378125Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:41:54.361203Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:41:56.456906Z,https://net.grundfos.com/appl/ccss/literature/library/98553255_CM_CME.pdf,HTTP_ERROR,pdf,401,Code HTTP non conforme : 401
+2026-11-05T10:41:57.540860Z,https://www.ksb.com/en-global/documentation/centrifugal_pumps_general.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:42:26.296464Z,https://www.sulzer.com/en/shared/documents/pumps/centrifugal-pumps-troubleshooting-guide.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-05T10:56:26.646740Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,0,"Erreur de connexion reseau apres 2 essais : HTTPSConnectionPool(host='www.pseau.org', port=443): Read timed out. (read timeout=25)"
+2026-11-05T10:57:31.845905Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,0,"Echec de connexion : HTTPSConnectionPool(host='upload.wikimedia.org', port=443): Read timed out. (read timeout=25)"
+2026-11-05T10:57:32.150102Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-05T10:57:32.150102Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:15:39.907684Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T22:15:40.709896Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T22:15:41.687603Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:15:41.689775Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:50:09.424835Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T22:50:10.090189Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T22:50:10.362856Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:50:10.365192Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:55:16.533017Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T22:55:18.323310Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T22:55:18.563395Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T22:55:18.564434Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:16:35.718057Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T23:16:37.389596Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T23:16:37.837909Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:16:37.844828Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:54:08.888931Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T23:54:09.637369Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T23:54:09.869207Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:54:09.871234Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:56:29.344988Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T23:56:31.991632Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T23:56:32.340060Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:56:32.344255Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:58:49.377115Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-22T23:58:51.415462Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-22T23:58:51.640333Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-22T23:58:51.647046Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T00:07:29.938567Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-23T00:07:31.894778Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-23T00:07:32.210648Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T00:07:32.213091Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T00:13:43.790298Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-23T00:13:45.952128Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-23T00:13:46.270091Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T00:13:46.271230Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T01:05:29.380551Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-23T01:05:30.569777Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-23T01:05:31.247194Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-23T01:05:31.249212Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T16:03:58.254737Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-29T16:04:00.132053Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-29T16:04:00.899982Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T16:04:00.904031Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:10:04.305414Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-29T19:10:07.211954Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-29T19:10:07.437461Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:10:07.438879Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:28:52.227082Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-29T19:28:56.063612Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-29T19:28:56.329957Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:28:56.331183Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:37:21.518416Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,0,"Erreur de connexion reseau apres 2 essais : HTTPSConnectionPool(host='static.pseau.org', port=443): Read timed out. (read timeout=25)"
+2026-11-29T19:37:25.151034Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-29T19:37:25.278042Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:37:25.279165Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:43:08.382559Z,https://www.pseau.org/outils/ouvrages/grundfos_the_pump_handbook.pdf,HTTP_ERROR,pdf,404,Code HTTP non conforme : 404
+2026-11-29T19:43:11.883613Z,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Centrifugal_Pump.svg/800px-Centrifugal_Pump.svg.png,HTTP_ERROR,image,400,Code HTTP invalide : 400
+2026-11-29T19:43:12.006520Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8
+2026-11-29T19:43:12.007522Z,https://test.local/orig.png,DUPLICATE_SHA256,image,0,Doublon exact detecte pour SHA-256 : 1738a79b8154d859b092147e7c05fcdd6b676eb28c28a6004ea2f7aa863525d8

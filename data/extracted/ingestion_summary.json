@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "start_time": "2026-11-29 19:43:12",
+  "corpus_dir": "C:\\Users\\DELL\\Desktop\\L1_MaintiDoc_ELMANSOURI_MOUKHLISS\\corpus",
+  "total_documents_manifest": 40,
+  "documents_processed": 40,
+  "total_pages_extracted": 56,
+  "ocr_documents_processed": 2,
+  "visual_elements_cataloged": 10,
+  "errors": [],
+  "warnings": [],
+  "duration_seconds": 1.36
+}

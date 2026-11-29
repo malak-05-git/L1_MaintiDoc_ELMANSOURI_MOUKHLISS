@@ -1,0 +1,22 @@
+{
+  "equipement_id": "POMPE-PC-02",
+  "famille_equipement": "pompes_centrifuges",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-08-30",
+  "interventions": [
+    {
+      "date": "2026-02-18",
+      "technicien": "M. Alami",
+      "type": "corrective",
+      "code_alarme": "P-AL03",
+      "description": "Declenchement alarme surchauffe palier. Vidange complete carter et debouchage conduite graissage."
+    },
+    {
+      "date": "2026-08-30",
+      "technicien": "T. Benali",
+      "type": "preventive",
+      "code_alarme": null,
+      "description": "Remplacement cartouche filtre a huile de lubrification 10 microns. Pression stabilisee a 2.5 bar."
+    }
+  ]
+}

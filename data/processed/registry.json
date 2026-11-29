@@ -1,0 +1,32 @@
+{
+  "manuel_pompe_summit_2196": {
+    "doc_id": "manuel_pompe_summit_2196",
+    "filename": "manuel_pompe_summit_2196.pdf",
+    "title": "Manuel Pompes Centrifuges Summit 2196 / 2796",
+    "filepath": "data/raw/manuel_pompe_summit_2196.pdf",
+    "sha256": "ab1b687d0b3976677486b37b4720570e478002d6a4bf72e2e65d89991126a417",
+    "file_size_bytes": 1366093,
+    "page_count": 57,
+    "chunk_count": 108,
+    "figures_count": 24,
+    "equipment_family": "pompes_centrifuges",
+    "equipment_id": "SUMMIT-2196",
+    "status": "INDEXED",
+    "indexed_at": "2026-11-22T22:34:52.923463"
+  },
+  "manuel_compresseur_twinbusch": {
+    "doc_id": "manuel_compresseur_twinbusch",
+    "filename": "manuel_compresseur_twinbusch.pdf",
+    "title": "Manuel Compresseur d'Air Twin Busch TWKL-200",
+    "filepath": "data/raw/manuel_compresseur_twinbusch.pdf",
+    "sha256": "7074cd8a13777a3c77be0c6fa498f0b7af8cfcd76a9e9a25b9bac5fc1dd9fc1c",
+    "file_size_bytes": 1302769,
+    "page_count": 15,
+    "chunk_count": 26,
+    "figures_count": 44,
+    "equipment_family": "compresseurs_air",
+    "equipment_id": "TWINBUSCH-200",
+    "status": "INDEXED",
+    "indexed_at": "2026-11-22T22:35:45.129214"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "equipement_id": "COMP-CA-02",
+  "famille_equipement": "compresseurs_air",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-10-11",
+  "interventions": [
+    {
+      "date": "2026-05-10",
+      "technicien": "K. Idrissi",
+      "type": "corrective",
+      "code_alarme": "C-AL01",
+      "description": "Alerte temperature refoulement 108 deg C. Depoussierage echangeur et nettoyage ailettes radiateur combine."
+    },
+    {
+      "date": "2026-10-11",
+      "technicien": "F. Mansour",
+      "type": "corrective",
+      "code_alarme": null,
+      "description": "Demontage bol separateur condensats et detartrage sonde capacitive selon fiche procedure_condensats_ca_200."
+    }
+  ]
+}

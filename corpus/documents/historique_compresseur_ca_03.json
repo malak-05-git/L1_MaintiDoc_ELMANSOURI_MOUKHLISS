@@ -1,0 +1,22 @@
+{
+  "equipement_id": "COMP-CA-03",
+  "famille_equipement": "compresseurs_air",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-08-15",
+  "interventions": [
+    {
+      "date": "2026-03-29",
+      "technicien": "K. Idrissi",
+      "type": "preventive",
+      "code_alarme": null,
+      "description": "Remplacement cartouche deshuileuse sous cuve et verification de la tension des courroies trapezoidales."
+    },
+    {
+      "date": "2026-08-15",
+      "technicien": "F. Mansour",
+      "type": "corrective",
+      "code_alarme": "C-AL04",
+      "description": "Declenchement arret d'urgence suite a choc chariot atelier. Verification integrite carter et deverrouillage coup de poing."
+    }
+  ]
+}

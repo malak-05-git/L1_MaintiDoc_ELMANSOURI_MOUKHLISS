@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Lock files and local temp DB locks
+*.lock
+.lock
+data/qdrant_db/.lock
+data/qdrant_db/*/.lock
+
+# Environments & OS
+.env
+.venv
+env/
+venv/
+ENV/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

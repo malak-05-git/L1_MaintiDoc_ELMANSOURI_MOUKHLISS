@@ -1,0 +1,22 @@
+{
+  "equipement_id": "POMPE-PC-03",
+  "famille_equipement": "pompes_centrifuges",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-09-05",
+  "interventions": [
+    {
+      "date": "2026-04-14",
+      "technicien": "S. Cherkaoui",
+      "type": "preventive",
+      "code_alarme": null,
+      "description": "Vidange d'huile semestrielle et controle du jeu axial de l'impulseur. Valeur mesuree 0.14 mm conforme."
+    },
+    {
+      "date": "2026-09-05",
+      "technicien": "M. Alami",
+      "type": "corrective",
+      "code_alarme": "P-AL04",
+      "description": "Alarme niveau bas bache aspiration. Reinitialisation capteur niveau a flotteur et reamorcage corps."
+    }
+  ]
+}

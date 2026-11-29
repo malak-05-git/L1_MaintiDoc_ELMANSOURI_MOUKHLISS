@@ -1,0 +1,40 @@
+# ==============================================================================
+# MAINTiDOC — Dépendances Logicielles Officielles (Livrable 2)
+# Module : Projet intégrateur d'IA générative multimodale (EMSI Centre Orangers)
+# Auteurs : Salma EL MANSOURI & Malak MOUKHLISS (5IIR - G4 Centre Orangers)
+# ==============================================================================
+
+# Core & Traitement PDF / OCR / Vision
+pymupdf>=1.24.0,<2.1.0
+pillow>=10.2.0
+pytesseract>=0.3.10
+rapidocr-onnxruntime>=1.3.0
+
+# RAG, Recherche Hybride & Vectorielle
+fastembed>=0.3.0,<1.0.0
+qdrant-client>=1.9.0,<2.0.0
+rank-bm25>=0.2.2
+numpy>=1.26.0
+
+# API Backend REST
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+starlette>=0.37.0
+
+# Interface Utilisateur Streamlit & Visualisation
+streamlit>=1.32.0
+plotly>=5.18.0
+
+# Génération de Rapports PDF & Configuration
+reportlab>=4.0.0
+pyyaml>=6.0
+
+# Réseau, Collecte & Données
+requests>=2.31.0
+python-dotenv>=1.0.0
+pandas>=2.2.0
+
+# Tests & Qualité de Code
+pytest>=8.0.0
+httpx>=0.27.0

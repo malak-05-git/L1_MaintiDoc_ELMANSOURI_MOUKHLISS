@@ -1,0 +1,22 @@
+{
+  "equipement_id": "COMP-CA-01",
+  "famille_equipement": "compresseurs_air",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-06-18",
+  "interventions": [
+    {
+      "date": "2026-01-20",
+      "technicien": "K. Idrissi",
+      "type": "corrective",
+      "code_alarme": "C-AL03",
+      "description": "Colmatage filtre aspiration apres tempete de poussiere. Remplacement cartouche OEM-FILT-CA01. Delta P redevu normal."
+    },
+    {
+      "date": "2026-06-18",
+      "technicien": "F. Mansour",
+      "type": "preventive",
+      "code_alarme": null,
+      "description": "Controle annuel de la soupape de securite tarée a 10.5 bar. Test declenchement banc pneumatique conforme."
+    }
+  ]
+}

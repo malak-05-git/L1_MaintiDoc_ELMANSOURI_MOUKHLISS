@@ -1,0 +1,77 @@
+# ==============================================================================
+# MAINTiDOC - CONFIGURATION OFFICIELLE DES UTILISATEURS ET GROUPES (ACL L2)
+# ==============================================================================
+
+groupes:
+  techniciens_pompes:
+    description: "Techniciens habilités pour la maintenance des pompes centrifuges"
+    familles_autorisees:
+      - "pompes_centrifuges"
+    prefix_documents_autorises:
+      - "DOC_POMPE_"
+      - "DOC-POMPE-"
+      - "manuel_pompe_summit_2196"
+      - "img_panneau_pc_"
+      - "manuel_pompe_pc_"
+      - "securite_energies_pc_"
+      - "schema_hydraulique_pc_"
+      - "schema_lubrification_pc_"
+
+  techniciens_compresseurs:
+    description: "Techniciens habilités pour la maintenance des compresseurs d'air"
+    familles_autorisees:
+      - "compresseurs_air"
+    prefix_documents_autorises:
+      - "DOC_COMP_"
+      - "DOC-COMP-"
+      - "manuel_compresseur_twinbusch"
+      - "img_panneau_ca_"
+      - "procedure_condensats_ca_"
+      - "schema_pneumatique_ca_"
+      - "schema_refroidissement_ca_"
+
+  responsables:
+    description: "Superviseurs et ingénieurs de maintenance (Accès intégral)"
+    familles_autorisees:
+      - "pompes_centrifuges"
+      - "compresseurs_air"
+    prefix_documents_autorises:
+      - "*"
+
+  stagiaires:
+    description: "Personnel en formation sans habilitation machine (Accès restreint)"
+    familles_autorisees: []
+    prefix_documents_autorises: []
+
+utilisateurs:
+  - id: "tech_pompe_1"
+    username: "salma_pompes"
+    nom_complet: "Salma EL MANSOURI"
+    email: "salma.elmansouri@maintidoc.emsi.ma"
+    groupe: "techniciens_pompes"
+    token: "tok_salma_pompe_77a9"
+    actif: true
+
+  - id: "tech_comp_1"
+    username: "malak_comp"
+    nom_complet: "Malak MOUKHLISS"
+    email: "malak.moukhliss@maintidoc.emsi.ma"
+    groupe: "techniciens_compresseurs"
+    token: "tok_malak_comp_32b8"
+    actif: true
+
+  - id: "superviseur_1"
+    username: "karim_resp"
+    nom_complet: "Karim BENNANI"
+    email: "karim.bennani@maintidoc.emsi.ma"
+    groupe: "responsables"
+    token: "tok_karim_resp_99c1"
+    actif: true
+
+  - id: "stagiaire_1"
+    username: "yassine_stagiaire"
+    nom_complet: "Yassine TAZI"
+    email: "yassine.tazi@maintidoc.emsi.ma"
+    groupe: "stagiaires"
+    token: "tok_yassine_stag_00d4"
+    actif: true

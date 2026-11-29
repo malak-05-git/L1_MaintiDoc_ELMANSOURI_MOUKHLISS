@@ -1,0 +1,22 @@
+{
+  "equipement_id": "POMPE-PC-01",
+  "famille_equipement": "pompes_centrifuges",
+  "statut_actuel": "en_service",
+  "derniere_maintenance": "2026-07-25",
+  "interventions": [
+    {
+      "date": "2026-03-12",
+      "technicien": "T. Benali",
+      "type": "corrective",
+      "code_alarme": "P-AL01",
+      "description": "Signalement vibrations anormales. Remplacement flector elastique accouplement. Niveau vib redecendu a 1.9 mm/s."
+    },
+    {
+      "date": "2026-07-25",
+      "technicien": "S. Cherkaoui",
+      "type": "preventive",
+      "code_alarme": null,
+      "description": "Controle d'alignement au comparateur et appoint d'huile dans carter palier. RAS."
+    }
+  ]
+}
