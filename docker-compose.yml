@@ -1,13 +1,12 @@
-version: '3.8'
-
 # ==============================================================================
 # MAINTiDOC — Stack Docker Compose Officielle (Livrable 2)
-# Services intégrés :
-#  1. FastAPI (Backend REST & Endpoints Multimodaux L2)
-#  2. Streamlit (Frontend Supervision Industrielle & RAG Multimodal)
-#  3. Qdrant (Base Vectorielle Locale Haute Performance)
+# Services opérationnels :
+#  1. Qdrant (Base Vectorielle Haute Performance — Image Locale qdrant:latest)
+#  2. FastAPI (Backend REST & Endpoints Multimodaux L2)
+#  3. Streamlit (Frontend Supervision Industrielle & RAG Multimodal)
+# Services d'infrastructure étendue (optionnels sous profil 'storage') :
 #  4. PostgreSQL (Base Relationnelle & GMAO)
-#  5. MinIO (Stockage Objet S3-compatible pour PDF & Schémas)
+#  5. MinIO (Stockage Objet S3)
 # ==============================================================================
 
 networks:
@@ -24,7 +23,7 @@ services:
   # 1. BASE DE DONNÉES VECTORIELLE : QDRANT
   # ----------------------------------------------------------------------------
   qdrant:
-    image: qdrant/qdrant:v1.11.0
+    image: qdrant/qdrant:latest
     container_name: maintidoc-qdrant
     restart: unless-stopped
     ports:
@@ -37,60 +36,13 @@ services:
     networks:
       - maintidoc-network
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:6333/healthz"]
+      test: ["CMD-SHELL", "cat /dev/null > /dev/tcp/localhost/6333 || exit 1"]
       interval: 10s
       timeout: 5s
       retries: 5
 
   # ----------------------------------------------------------------------------
-  # 2. BASE DE DONNÉES RELATIONNELLE : POSTGRESQL
-  # ----------------------------------------------------------------------------
-  postgres:
-    image: postgres:16-alpine
-    container_name: maintidoc-postgres
-    restart: unless-stopped
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_USER: ${POSTGRES_USER:-maintidoc_admin}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-maintidoc_secure_password_2026}
-      POSTGRES_DB: ${POSTGRES_DB:-maintidoc_gmao}
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-    networks:
-      - maintidoc-network
-    healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U maintidoc_admin -d maintidoc_gmao"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
-
-  # ----------------------------------------------------------------------------
-  # 3. STOCKAGE OBJET S3 : MINIO
-  # ----------------------------------------------------------------------------
-  minio:
-    image: minio/minio:RELEASE.2024-05-28T17-19-04Z
-    container_name: maintidoc-minio
-    restart: unless-stopped
-    command: server /data --console-address ":9001"
-    ports:
-      - "9000:9000"
-      - "9001:9001"
-    environment:
-      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minio_admin}
-      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minio_secure_password_2026}
-    volumes:
-      - minio_data:/data
-    networks:
-      - maintidoc-network
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
-      interval: 15s
-      timeout: 5s
-      retries: 3
-
-  # ----------------------------------------------------------------------------
-  # 4. BACKEND API : FASTAPI
+  # 2. BACKEND API : FASTAPI
   # ----------------------------------------------------------------------------
   fastapi:
     build:
@@ -105,29 +57,18 @@ services:
       - APP_ENV=production
       - QDRANT_HOST=qdrant
       - QDRANT_PORT=6333
-      - POSTGRES_HOST=postgres
-      - MINIO_HOST=minio
       - ACL_CONFIG_PATH=config/utilisateurs.yaml
     volumes:
       - .:/app
       - ./data:/app/data
     depends_on:
       qdrant:
-        condition: service_healthy
-      postgres:
-        condition: service_healthy
-      minio:
-        condition: service_healthy
+        condition: service_started
     networks:
       - maintidoc-network
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
 
   # ----------------------------------------------------------------------------
-  # 5. FRONTEND SUPERVISION : STREAMLIT
+  # 3. FRONTEND SUPERVISION : STREAMLIT
   # ----------------------------------------------------------------------------
   streamlit:
     build:
@@ -148,6 +89,42 @@ services:
       - ./data:/app/data
     depends_on:
       fastapi:
-        condition: service_healthy
+        condition: service_started
+    networks:
+      - maintidoc-network
+
+  # ----------------------------------------------------------------------------
+  # 4. SERVICES OPTIONNELS (PROFIL 'storage')
+  # ----------------------------------------------------------------------------
+  postgres:
+    image: postgres:alpine
+    container_name: maintidoc-postgres
+    restart: unless-stopped
+    profiles: ["storage"]
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-maintidoc_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-maintidoc_secure_password_2026}
+      POSTGRES_DB: ${POSTGRES_DB:-maintidoc_gmao}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - maintidoc-network
+
+  minio:
+    image: minio/minio:latest
+    container_name: maintidoc-minio
+    restart: unless-stopped
+    profiles: ["storage"]
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-minio_admin}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-minio_secure_password_2026}
+    volumes:
+      - minio_data:/data
     networks:
       - maintidoc-network
