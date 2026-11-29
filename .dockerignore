@@ -1,0 +1,22 @@
+# Ignorer les verrous de base de donnees et caches
+**/.lock
+*.lock
+data/qdrant_db/.lock
+data/qdrant_db/*/.lock
+data/qdrant_db/
+
+# Ignorer git et environnements
+.git
+.github
+.venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Ignorer les archives zip lourdes
+*.zip
+*.tar.gz
+*.pdf
+eval/
