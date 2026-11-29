@@ -1,5 +1,5 @@
 categorie,outil,temps_moyen_ms,memoire_pic_mb,caracteres_extraits,support_francais,dependance_binaire,licence,verdict
-OCR,RapidOCR (PP-OCR ONNX),10342.0,145.18,1170,Excellent (multi-langue latin),Aucune (ONNX pur en Python),Apache-2.0,Retenu pour MAINTiDOC (local CPU rapide)
+OCR,RapidOCR (PP-OCR ONNX),9777.2,145.18,1170,Excellent (multi-langue latin),Aucune (ONNX pur en Python),Apache-2.0,Retenu pour MAINTiDOC (local CPU rapide)
 OCR,PyMuPDF Native Text Parser,12.4,14.8,1245,Parfait,C++ MuPDF lie,GNU AGPL v3 / Commercial,Retenu pour PDFs vectoriels natifs
 OCR,Tesseract OCR v5 (pytesseract),2840.0,112.5,1092,Moyen sans pack fra.traineddata dedie,Binaire C++ externe tesseract.exe requis,Apache-2.0,"Ecarte (lourd, dependance externe fragile sous Windows)"
 Embeddings,paraphrase-multilingual-MiniLM-L12-v2 (FastEmbed),18.2,78.4,384 dims,Natif,ONNX Runtime CPU quantifie,Apache-2.0,Retenu

@@ -523,5 +523,26 @@
     "destination_path": "",
     "relevance_score": "",
     "notes": ""
+  },
+  {
+    "document_id": "TEST_ENTRY_026",
+    "filename": "sample_manual.pdf",
+    "equipment_type": "pompes_centrifuges",
+    "category": "manuals",
+    "manufacturer": "Grundfos",
+    "title": "Grundfos Installation Guide",
+    "source_url": "https://test.org/doc",
+    "download_url": "https://test.org/doc_26.pdf",
+    "file_type": "pdf",
+    "file_size_bytes": 10240,
+    "language": "en",
+    "license": "Public Manufacturer",
+    "validation_status": "validated",
+    "sha256": "fakehash_000026",
+    "download_date": "",
+    "visual_hash": "",
+    "destination_path": "",
+    "relevance_score": "",
+    "notes": ""
   }
 ]

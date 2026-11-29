@@ -24,3 +24,4 @@ TEST_ENTRY_022,sample_manual.pdf,pompes_centrifuges,manuals,Grundfos,Grundfos In
 TEST_ENTRY_023,sample_manual.pdf,pompes_centrifuges,manuals,Grundfos,Grundfos Installation Guide,https://test.org/doc,https://test.org/doc_23.pdf,pdf,10240,en,Public Manufacturer,,validated,fakehash_000023,,,,
 TEST_ENTRY_024,sample_manual.pdf,pompes_centrifuges,manuals,Grundfos,Grundfos Installation Guide,https://test.org/doc,https://test.org/doc_24.pdf,pdf,10240,en,Public Manufacturer,,validated,fakehash_000024,,,,
 TEST_ENTRY_025,sample_manual.pdf,pompes_centrifuges,manuals,Grundfos,Grundfos Installation Guide,https://test.org/doc,https://test.org/doc_25.pdf,pdf,10240,en,Public Manufacturer,,validated,fakehash_000025,,,,
+TEST_ENTRY_026,sample_manual.pdf,pompes_centrifuges,manuals,Grundfos,Grundfos Installation Guide,https://test.org/doc,https://test.org/doc_26.pdf,pdf,10240,en,Public Manufacturer,,validated,fakehash_000026,,,,
