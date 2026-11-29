@@ -1,0 +1,42 @@
+================================================================================
+MAINTiDOC — LIVRABLE 2 : LIEN DU DÉPÔT GITHUB & MÉTADONNÉES DE VERSION
+================================================================================
+
+1. INFORMATIONS DU PROJET
+-------------------------
+Nom du projet   : MAINTiDOC — Assistant Documentaire Multimodal et Agentique pour la Maintenance
+Module          : Projet intégrateur d'IA générative multimodale
+Établissement   : École Marocaine des Sciences de l'Ingénieur (EMSI — Centre Orangers)
+Promotion / Gpe : 5IIR — Groupe G4
+Auteurs         : Salma EL MANSOURI & Malak MOUKHLISS
+Nom du binôme   : ELMANSOURI
+
+2. DÉPÔT GITHUB OFFICIEL & VERSIONNEMENT
+----------------------------------------
+URL du Dépôt    : https://github.com/salma-elmansouri/MAINTiDOC
+Branche         : master (ou main)
+Tag de Release  : v0.2-L2
+Commit Hash     : ca9e9035f890260611d155afe3758f16ca02f231
+Date du Commit  : 29 Novembre 2026
+
+3. RÉSUMÉ DES LIVRABLES FOURNIS DANS LE DÉPÔT
+----------------------------------------------
+- Rapport Officiel L2  : L2_MaintiDoc_ELMANSOURI_Rapport.pdf (8 pages certifiées)
+- Veille Scientifique  : L2_MaintiDoc_ELMANSOURI_Veille.pdf (3 pages, 6 sources 2023-2024)
+- Dossier Résultats    : L2_MaintiDoc_ELMANSOURI_Resultats/
+    * 6 Captures écran : L2_MaintiDoc_ELMANSOURI_Resultats/captures/
+    * Banc d'essai     : questions_test.csv (20 questions) & resultats_evaluation.csv
+    * Benchmarks       : benchmark_outils.csv & BENCHMARK_OUTILS.md
+    * Veille sources   : sources_veille.csv & veille_rag.md
+- Infrastructure       : docker-compose.yml (5 services), Dockerfile, .env.example
+- Contrôle d'accès     : config/utilisateurs.yaml & security/access_control.py (Pre-Search ACL)
+- Moteur Multimodal    : rag/visual_indexer.py (Modes A, B, C) & rag/hybrid_search.py (RRF k=60)
+- Tests Automatisés    : 102 tests pytest (100% passés)
+
+4. COMMANDE DE CLONAGE & DÉMARRAGE RAPIDE
+------------------------------------------
+git clone https://github.com/salma-elmansouri/MAINTiDOC.git
+cd MAINTiDOC
+git checkout v0.2-L2
+docker-compose up -d --build
+================================================================================
