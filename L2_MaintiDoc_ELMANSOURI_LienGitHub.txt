@@ -16,7 +16,7 @@ Nom du binôme   : ELMANSOURI
 URL du Dépôt    : https://github.com/salma-elmansouri/MAINTiDOC
 Branche         : master (ou main)
 Tag de Release  : v0.2-L2
-Commit Hash     : e41fdfc68fe32d7fd88d436906e5b9bf33387910
+Commit Hash     : 47f05c68 (Tag v0.2-L2)
 Date du Commit  : 29 Novembre 2026
 
 3. RÉSUMÉ DES LIVRABLES FOURNIS DANS LE DÉPÔT
